@@ -1,6 +1,6 @@
 // 合言葉の画面と、暗号化した中身を保存する。開いたあとのゲームは hidamari-app に入る。
 // 同じ github.io にほかのゲームもあるので、保存場所の名前は必ず hidamari- で始め、hidamari- 以外は消さない。
-const V = 'hidamari-shell-a55586641a', APP = 'hidamari-app', FONT = 'hidamari-font';
+const V = 'hidamari-shell-f0fc76f5f1', APP = 'hidamari-app', FONT = 'hidamari-font';
 const F = ['index.html', 'game.bin', 'manifest.webmanifest', 'gate.jpg', 'icons/180.png', 'icons/192.png', 'icons/512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(F.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil((async () => {
